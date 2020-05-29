@@ -15,6 +15,7 @@ This directory contains controllers and entities on php Laravel.
 ## web
 Directory contains front end, main layout and pages. 
 #### Content overview:
+```
 web  
 ├── src  
 │   ├── Pages  
@@ -24,6 +25,7 @@ web
 ├── sources  
 ├── public  
 └── build  
+```
 
 
 For more details see [Web project layout]().
