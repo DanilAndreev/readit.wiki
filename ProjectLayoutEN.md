@@ -11,6 +11,21 @@ For example, directory web contains client application on ReactJS, backend direc
 
 ## backend
 This directory contains controllers and entities on php Laravel.
+#### Content overview:
+```
+backend  
+├── app  
+│   ├── Http   
+│   │   ├── Controllers  
+│   │   ├── Requests  
+│   │   └── ...  
+│   └── ...  
+├── config  
+├── database  
+├── public  
+└── routes  
+```
+For more details see [Web project layout]().
 
 ## web
 Directory contains front end, main layout and pages. 
