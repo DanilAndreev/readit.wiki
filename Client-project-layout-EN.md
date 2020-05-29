@@ -1,2 +1,1 @@
-> > adf
-> > > 
+# Client project layout  
