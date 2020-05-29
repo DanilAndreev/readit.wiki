@@ -8,15 +8,15 @@
   * [Themes](#Themes)  
   * [Utilities](#Utilities)  
 ### Files:
-* [.env.development]()
-* [.env.production]()
-* [package.json]()
 * src
   * [App.js]()
   * [index.js]()
 * public
   * [index.html]()
   * [.htaccess]()
+* [.env.development]()
+* [.env.production]()
+* [package.json]()
 
 ## build
 In this folder 
