@@ -25,7 +25,7 @@ backend
 ├── routes  
 └── ...  
 ```
-For more details see [Web project layout]().
+For more details see [API project layout]().
 
 ## web
 Directory contains front end, main layout and pages. 
