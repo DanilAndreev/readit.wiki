@@ -4,7 +4,6 @@ For example, directory web contains client application on ReactJS, backend direc
 
 ### Sub-projects directories:
 * [backend](#backend) - contains API based on Laravel
-  * asdfsf
 * [web](#web) - contains client based on ReactJS
 * [desing](#design) - contains design files made by [Figma](https://www.figma.com/)
 * [documents](#documents) - contains reports for KPI University
