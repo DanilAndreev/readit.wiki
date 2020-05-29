@@ -48,5 +48,6 @@ Threre you can find Figma files of legacy design for this project. [Layout](http
 ## documents
 Here we gathered documentation from out course work in KPI University. Directory contains reports for all authors of this project. This directory not participates in project and need just for university.
 
+---
 ##### Other languages:
 * [Russian](/DanilAndreev/starscream_project/wiki/Home-RU)  
