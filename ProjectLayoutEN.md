@@ -22,7 +22,8 @@ backend
 ├── config  
 ├── database  
 ├── public  
-└── routes  
+├── routes  
+└── ...  
 ```
 For more details see [Web project layout]().
 
