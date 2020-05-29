@@ -41,7 +41,7 @@ web
 ├── public  
 └── build  
 ```
-For more details see [Client project layout]().
+For more details see [Client project layout](/DanilAndreev/starscream_project/wiki/Client-project-layout-EN).
 
 ## design
 Threre you can find Figma files of legacy design for this project. [Layout](https://www.figma.com/) of application were changed during development process and need just for course work report.
