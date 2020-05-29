@@ -6,4 +6,4 @@
 * [Providers]()
 
 ##### Read languages:
-* [Russian](DanilAndreev/starscream_project/wiki/Home-RU)
+* [Russian](/wiki/Home-RU)
