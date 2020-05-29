@@ -41,7 +41,7 @@ web
 ├── public  
 └── build  
 ```
-For more details see [Web project layout]().
+For more details see [Client project layout]().
 
 ## design
 Threre you can find Figma files of legacy design for this project. [Layout](https://www.figma.com/) of application were changed during development process and need just for course work report.
