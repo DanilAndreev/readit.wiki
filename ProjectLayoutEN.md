@@ -14,6 +14,12 @@ This directory contains controllers and entities on php Laravel.
 
 ## web
 Directory contains front end, main layout and pages. 
+#### Content overview:
+* src
+* sources
+* public
+* build
+Fro more details see [Web project layout]().
 
 ## design
 Threre you can find Figma files of legacy design for this project. [Layout](https://www.figma.com/) of application were changed during development process and need just for course work report.
