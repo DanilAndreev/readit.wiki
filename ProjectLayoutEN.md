@@ -26,7 +26,6 @@ web
 ├── public  
 └── build  
 ```
----
 For more details see [Web project layout]().
 
 ## design
