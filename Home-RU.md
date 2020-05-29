@@ -5,5 +5,6 @@
 * [Библиотеки]()
 * [Провайдеры]()
 
+---
 ##### Другие языки:
 * [English](/DanilAndreev/starscream_project/wiki/Home)
