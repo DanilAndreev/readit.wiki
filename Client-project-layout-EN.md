@@ -23,6 +23,7 @@ In this folder is the builded version of the client, made by **npm** with
 ### ```npm run build -p```
 
 ## public
+#### Structure:
 ```
 public 
 ├── .htaccess  
@@ -31,7 +32,7 @@ public
 ├── manifest.json  
 └── robots.txt  
 ```
-
+---
 #### .htaccess
 This file tells apache web server how to redirect pages and load pages to client and another config information.
 ```
