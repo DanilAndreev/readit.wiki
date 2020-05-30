@@ -20,4 +20,4 @@
 
 ## build
 In this folder is the builded version of the client, made by **npm** with  
-```npm run build -p``` command
+```npm run build -p```
