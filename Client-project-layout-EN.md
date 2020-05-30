@@ -112,4 +112,9 @@ The web app manifest is a JSON file that tells the browser about your Progressiv
 
 #### robots.txt
 A robots.txt file tells search engine crawlers which pages or files the crawler can or can't request from web application.
+```
+# https://www.robotstxt.org/robotstxt.html
+User-agent: *
+Disallow:
+```
 
