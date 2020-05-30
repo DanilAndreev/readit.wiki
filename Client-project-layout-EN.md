@@ -20,7 +20,8 @@
 
 ## build
 In this folder is the builded version of the client, made by **npm** with  
-### ```npm run build -p```
+### ```npm run build -p```  
+> This folder shuold be moved to web hosting etc.
 
 ## public
 #### Structure:
