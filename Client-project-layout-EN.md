@@ -34,6 +34,12 @@ public
 
 #### .htaccess
 This file tells apache web server how to redirect pages and load pages to client and another config information.
+```
+Options -MultiViews
+    RewriteEngine On
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteRule ^ index.html [QSA,L]
+```
 
 #### favicon.png
 Favicon.png is a logo of app, which displayed in the browser tab.
