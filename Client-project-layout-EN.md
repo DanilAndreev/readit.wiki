@@ -20,4 +20,18 @@
 
 ## build
 In this folder is the builded version of the client, made by **npm** with  
-```npm run build -p```
+### ```npm run build -p```
+
+## public
+```
+public 
+├── .htaccess  
+├── favicon.png  
+├── index.html  
+├── manifest.json  
+└── robots.txt  
+```
+
+#### robots.txt
+A robots.txt file tells search engine crawlers which pages or files the crawler can or can't request from web application.
+
