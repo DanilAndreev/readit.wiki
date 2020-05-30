@@ -13,7 +13,7 @@
   * [index.js]()
 * public
   * [index.html]()
-  * [.htaccess]()
+  * [.htaccess](#htaccess)
 * [.env.development]()
 * [.env.production]()
 * [package.json]()
