@@ -19,4 +19,5 @@
 * [package.json]()
 
 ## build
-In this folder 
+In this folder is the builded version of the client, made by **npm** with  
+```npm run build -p``` command
