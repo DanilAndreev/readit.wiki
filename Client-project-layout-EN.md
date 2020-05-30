@@ -44,6 +44,7 @@ Options -MultiViews
 
 #### favicon.png
 Favicon.png is a logo of app, which displayed in the browser tab.
+[favicon.png](/DanilAndreev/starscream_project/blob/master/web/public/favicon.png)
 
 #### index.html
 This page - is a start point of the app, here scripts are connected and metadata is registered. Also here will be mounted **React**.
