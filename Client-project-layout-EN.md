@@ -36,7 +36,7 @@ public
 This file tells apache web server how to redirect pages and load pages to client and another config information.
 
 #### favicon.png
-Favicon.png is a logo of app, which displayed in the tab of browser.
+Favicon.png is a logo of app, which displayed in the browser tab.
 
 #### robots.txt
 A robots.txt file tells search engine crawlers which pages or files the crawler can or can't request from web application.
