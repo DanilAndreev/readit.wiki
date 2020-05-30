@@ -44,8 +44,10 @@ This page - is a start point of the app, here scripts are connected and metadata
 <!DOCTYPE html>
 <html lang="en">
   <head>
-    <meta charset="utf-8" />  <!-- Defining charset as utf-8 unicode -->
-    <link rel="icon" href="%PUBLIC_URL%/favicon.png" />  <!-- Adding favicon -->
+    <!-- Defining charset as utf-8 unicode -->
+    <meta charset="utf-8" />
+    <!-- Adding favicon -->
+    <link rel="icon" href="%PUBLIC_URL%/favicon.png" />
     <!-- More metadata -->
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#000000" />
@@ -60,7 +62,8 @@ This page - is a start point of the app, here scripts are connected and metadata
   </head>
   <body>
     <noscript>You need to enable JavaScript to run this app.</noscript>
-    <div id="root"></div>  <!-- Here will be mounted React and in this block will be React components -->
+    <!-- Here will be mounted React and in this block will be React components -->
+    <div id="root"></div>
   </body>
 </html>
 ```
