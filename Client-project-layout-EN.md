@@ -56,8 +56,10 @@ This page - is a start point of the app, here scripts are connected and metadata
       content="Web site created using create-react-app"
     />
     <link rel="apple-touch-icon" href="%PUBLIC_URL%/favicon.png" />
-    <link rel="stylesheet" 
-        href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700&display=swap" />
+    <link 
+        rel="stylesheet" 
+        href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700&display=swap" 
+    />
     <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
     <title>Readit</title>
   </head>
