@@ -79,7 +79,35 @@ This page - is a start point of the app, here scripts are connected and metadata
 </html>
 ```
 
-#
+#### manifest.json
+The web app manifest is a JSON file that tells the browser about your Progressive Web App and how it should behave when installed on the user's desktop or mobile device. A typical manifest file includes the app name, the icons the app should use, and the URL that should be opened when the app is launched.
+```
+{
+  "short_name": "Readit",
+  "name": "Readit",
+  "icons": [
+    {
+      "src": "favicon.ico",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    },
+    {
+      "src": "logo192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "logo512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "./threads",
+  "display": "standalone",
+  "theme_color": "#000000",
+  "background_color": "#ffffff"
+}
+```
 
 #### robots.txt
 A robots.txt file tells search engine crawlers which pages or files the crawler can or can't request from web application.
